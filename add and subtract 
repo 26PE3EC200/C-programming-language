@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main()
+{
+    int a, b, sum, difference;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+    difference = a - b;
+
+    printf("Addition = %d\n", sum);
+    printf("Subtraction = %d\n", difference);
+
+    return 0;
+}
